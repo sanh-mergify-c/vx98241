@@ -1,0 +1,9 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @vrel98241
+  refresh:
+    conditions:
+      - sender = @vrel98241
+queue_rules:
+  - name: default
